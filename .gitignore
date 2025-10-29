@@ -1,26 +1,28 @@
-# Ignore generated files
+# Python cache and build artifacts
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*.so
 
-# Ignore build outputs
+# Build & packaging
 build/
-
-# Ignore pip's wheel cache
-*.whl
-
-# Ignore installed packages' metadata
-pip-wheel-metadata/
-
-# Ignore Sphinx documentation builds
-.sphinx/build/
-
-# Ignore IDE-specific files
-*.impyla
-*.ipynb_checkpoints
-
-# Ignore generated configuration files
-pytest_cache/
+dist/
+*.egg-info/
 .eggs/
-.hgsecret
 
+# Environment and IDE
+.env
+.venv
+venv/
+.envrc
+.idea/
+.vscode/
+*.DS_Store
+
+# GPBlast local install
+gpblast.egg-info/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Logs and misc
+*.log
