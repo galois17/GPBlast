@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpblast"
+version = "0.1.0"
+description = "PyTorch-based Bayesian Optimization library."
+authors = [
+    { name = "Khem", email = "kveasna@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0",
+    "gpytorch>=1.11",
+    "matplotlib>=3.6"
+]
+
+[project.urls]
+Homepage = "https://github.com/galois17/gpblast"
+
+[tool.setuptools.packages.find]
+where = ["gpblast"]
