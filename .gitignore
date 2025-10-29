@@ -1,0 +1,26 @@
+# Ignore generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore build outputs
+build/
+
+# Ignore pip's wheel cache
+*.whl
+
+# Ignore installed packages' metadata
+pip-wheel-metadata/
+
+# Ignore Sphinx documentation builds
+.sphinx/build/
+
+# Ignore IDE-specific files
+*.impyla
+*.ipynb_checkpoints
+
+# Ignore generated configuration files
+pytest_cache/
+.eggs/
+.hgsecret
+
